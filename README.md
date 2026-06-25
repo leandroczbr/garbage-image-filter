@@ -5,7 +5,10 @@ sorting images based on simple color statistics. It was originally
 developed as a classifier to separate "rich" vs "garbage" images using
 a mix of color dominance, color variety (CQ), and brightness thresholds.
 
-The GUI lets you:
+<img width="982" height="622" alt="image" src="https://github.com/user-attachments/assets/f3537523-0f58-441e-85a3-eed78b19b161" />
+(Image filtering by brightness factors. Through research, I found out that photos' average colors are grouped in the middle of the color spectrum)
+
+### The GUI lets you:
 
 - Import two sets of images (e.g. representative "rich" and
   "garbage" folders).
